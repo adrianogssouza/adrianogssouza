@@ -1,8 +1,8 @@
-# OlÃ¡, eu sou Adriano Souza ðŸ‘‹
+# Olá, eu sou Adriano Souza 👋
 
-EletrotÃ©cnico com 10 anos de experiÃªncia em projetos de redes elÃ©tricas de mÃ©dia tensÃ£o, atualmente em transiÃ§Ã£o para Engenharia de Dados, com interesse em aplicaÃ§Ãµes de dados, automaÃ§Ã£o e Smart Grids no setor elÃ©trico.
+Eletrotécnico com 10 anos de experiência em projetos de redes elétricas de média tensão, atualmente em transição para Engenharia de Dados, com interesse em aplicações de dados, automação e Smart Grids no setor elétrico.
 
-## ðŸŽ“ CertificaÃ§Ãµes e credenciais
+## 🎓 Certificações e credenciais
 
 <a href="https://www.credly.com/badges/130d71c5-9557-4af1-aed9-571e005d0c19">
   <img
@@ -16,4 +16,4 @@ EletrotÃ©cnico com 10 anos de experiÃªncia em projetos de redes elÃ©tricas
 
 Credencial digital autorizada pela **IBM** e emitida por meio da **Coursera**.
 
-**CompetÃªncias:** Data Engineering, SQL, ETL, ELT, Data Pipelines, Big Data, NoSQL e DBMS.
+**Competências:** Data Engineering, SQL, ETL, ELT, Data Pipelines, Big Data, NoSQL e DBMS.
